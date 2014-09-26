@@ -13,6 +13,6 @@ All of the items here need to be completed at some point. This is by no means a 
 * Scripting update: update to Lua 5.2.
 * Editor update: perhaps add more commands, making it behave sort of like ed, with regex parsing (using libpcre).
 * matching: add more matching code to match objects in inventory, room, etc. Perhaps also add helping functions to chain the two together.
-*Warnings: start enable warnings. Eventual code should compile with -Wextra with no warnings.
-*Cleanup: somehow, the world object became the central point for all objects, whether or not they belong there. The world object should perhaps only hold pointers to managers.
-*World properties: properties on world should be stored as they are on other objects. This allows for foo.bar, etc.
+* Warnings: start enabling warnings. Eventual code should compile with -Wextra and all extra warning flags listed with no warnings. (complete)
+* Cleanup: somehow, the world object became the central point for all objects, whether or not they belong there. The world object should perhaps only hold pointers to managers.
+* World properties: properties on world should be stored as they are on other objects. This allows for foo.bar, etc.
