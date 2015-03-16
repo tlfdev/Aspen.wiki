@@ -10,11 +10,11 @@ In order to download these on debian:
 ```apt-get install libssl-dev zlib1g-dev```
 
 ## compiling and running
-Checkout the repository:
-```git clone https://github.com/sorressean/aspen.git```
-Change to the source directory:
-```cd aspen/src```
-Compile Aspen:
-```make -j$(($(nproc) +1))```
-Run Aspen:
-```cd ..;./startup```
+Checkout the repository:  
+```git clone https://github.com/sorressean/aspen.git```  
+Change to the source directory:  
+```cd aspen/src```  
+Compile Aspen:  
+```make -j$(($(nproc) +1))```  
+Run Aspen:  
+```cd ..;./startup```  
