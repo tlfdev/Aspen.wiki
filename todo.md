@@ -1,15 +1,41 @@
-# todo
-All of the items here need to be completed at some point. This is by no means a fully inclusive list.
+#todo
+As aspen has been in development for a long while, we would really like to release a public stable version. The below list is a to-do list (milestones) of each item that needs to be handled before a public release can in fact be made.
 
+At this point, no extra features should be added (unless noted here) and care should be taken to clean up, polish and complete work on the items listed. This includes bugfixes and assurance that the base is stable.
 
-* clean up code: some of the code is some of the first I've written in a project this large, and is bound to be messy/not follow naming conventions. I would also like to revamp the design some.
-* Extract config: configuration should be extracted out to an XML file and read in. This obviously doesn't make much sense for profiling defines, but it would be useful for mud name, idle time, etc.
-* OLC: everything in the game should be editable. This is partially there, but obviously needs some help. This also includes properties.
-* Components: revamp components so that adding them is a lot easier; I like the system, but it could be documented better and perhaps a script could be setup to create the classes.
-* scripts: Finish making everything available to Angelscript.
-* Documentation: document document, nuf said.
-* serialization: Switch to Tinyxml2. This is quite an undertaking as it requires we rethink serialization, but it's a pretty important task. It needs to happen sooner rather than later, as Tinyxml2 makes more sense, is smaller on memory and in general is faster.
-* Editor update: perhaps add more commands, making it behave sort of like ed, with regex parsing (using libpcre).
-* matching: add more matching code to match objects in inventory, room, etc. Perhaps also add helping functions to chain the two together.
-* Warnings: start enabling warnings. Eventual code should compile with -Wextra and all extra warning flags listed with no warnings. (complete)
-* Cleanup: somehow, the world object became the central point for all objects, whether or not they belong there. The world object should perhaps only hold pointers to managers.
+When each of these items has been checked off and tested, we may continue adding new features to Aspen under a development branch.
+
+##Serialization
+* Update the code to use Tinyxml2.
+* Create a basic serialization API.
+
+##Networking
+* Update networking code to use libevent.
+* Clean up telnet and make sure it works on most common clients (this means you, MCCP).
+
+## internals
+* Minimize memory usage.
+* Separate socket and client code out into individual classes.
+* Separate some logic out from world, making World hold only pointers to individual objects as possible.
+* Add properties which can be exposed to OLC.
+* Make OLC cleaner to use.
+* Add help administration (editing, creating etc).
+* Clean up components.
+* Finish exposing Aspen to scripting.
+* Add unit tests.
+* Create a configuration system which can be used to load mud data.
+* Clean up the logging system.
+* Clean up enums so that they are easily extendable.
+* Add functionality to login to allow for adding extra prompts.
+* Convert callouts and pulses to use libevent's timers.
+* Create callout groups and a mechenism by which systems can be timed, tracked and profiled; should show stats for callout execution (especially specific groups), command execution, etc.
+* Extend mud configuration and document defines which will enable or disable code.
+
+##Asthetics
+* Basic code review.
+* Document code using Doxygen so that API documentation can be generated.
+* Write tutorials and documentation on core Aspen concepts (ComponentMeta, StaticObjects, etc).
+* Clean up code so that methods in source directly match the order of methods in header files.
+* Clean up includes.
+* Create developer and builder documentation as well as help files.
+* Create style guidelines for contributors to follow (Naming conventions, comments, formatting, unit tests, etc).
