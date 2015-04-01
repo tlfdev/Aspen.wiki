@@ -13,6 +13,7 @@ When each of these items has been checked off and tested, we may continue adding
 * Update networking code to use libevent.
 * Clean up telnet and make sure it works on most common clients (this means you, MCCP).
 * Add 256 color support.
+
 ## internals
 * Minimize memory usage.
 * Separate socket and client code out into individual classes.
