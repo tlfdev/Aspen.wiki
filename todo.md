@@ -11,12 +11,13 @@ When each of these items has been checked off and tested, we may continue adding
 ## internals
 * Minimize memory usage.
 * Separate some logic out from world, making World hold only pointers to individual objects as possible.
+* Convert the base to use more smart pointers for better memory management.
+* Code cleanup following styling guidelines.
 * Add properties which can be exposed to OLC. (mostly done).
 * Make OLC cleaner to use.
 * Add help administration (editing, creating etc).
 * Clean up components.
 * Finish exposing Aspen to scripting.
-* Add unit tests.
 * Create a configuration system which can be used to load mud data.
 * Clean up the logging system.
 * Clean up enums so that they are easily extendable. (This means switching to use #defines so that they can be extended. Most important for things like message types, etc).
