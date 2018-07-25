@@ -1,7 +1,7 @@
-#Getting Started
+# Getting Started
 * [[Building Aspen|installation]]
 * [[Our coding guidelines|style]]
-#development
+# Development
 * [[Aspen to-do|todo]]
-#Tutorials and Documentation
+# Tutorials and Documentation
 * [[Components and the Component System|components]]
